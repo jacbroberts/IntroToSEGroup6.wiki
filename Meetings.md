@@ -6,3 +6,4 @@ Github Repo created, all members and lab instructor added.
 Shared word document for Software Requirements Specification (SRS) Document created.
 ## 1:00
 Division of labor and work on SRS document begins.
+# September 4, 2024
