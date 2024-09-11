@@ -12,6 +12,8 @@ As a newcomer to this website, I want to be able to make an account, so that I c
 
 As a buyer, I want to be able to search for specific products on the website. This will let me use the platform more quickly and efficiently by taking me to the products I want immediately.
 
+## User_story_4: Compare Products
+
 ## User_story_5: Buy Products
 
 As a buyer, I want to be able to give my payment and shipping information so I can pay and receive my desired product. This will let me easily receive any product I want.
