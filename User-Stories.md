@@ -14,6 +14,8 @@ As a buyer, I want to be able to search for specific products on the website. Th
 
 ## User_story_4: Compare Products
 
+As a buyer, I want to compare similar products to each other so that I can see which ones are the best fit for my needs.
+
 ## User_story_5: Buy Products
 
 As a buyer, I want to be able to give my payment and shipping information so I can pay and receive my desired product. This will let me easily receive any product I want.
@@ -28,4 +30,8 @@ As a seller, I want to be able to add stock so buyers can purchase products from
 
 ## User_story_8: Approve/Block User Accounts
 
+As an admin, I need to be able to approve and block other accounts. This allows for the highest degree of safety and security on the website which creates a better experience for all users. 
+
 ## User_story_9: Oversee User Actions
+
+As an admin, I need the ability to view the account actions of other users to better inform my decisions on handling accounts and the websites environment. 
