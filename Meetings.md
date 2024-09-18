@@ -14,3 +14,8 @@ Work on SRS Document Continues.
 # September 11, 2024
 ## 12:00 
 Abhilash debriefs groups on Sprint 2.
+## 1:30
+Group puts final touches on Sprint 1.
+# September 18, 2024
+## 12:00
+Group begins work on Sprint 2
