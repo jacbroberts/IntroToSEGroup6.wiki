@@ -19,3 +19,8 @@ Group puts final touches on Sprint 1.
 # September 18, 2024
 ## 12:00
 Group begins work on Sprint 2
+## 1:15
+Group parts ways
+# September 25, 2024
+## 12:00
+Work on Sprint 2 continues. Group works on individual use case diagrams
