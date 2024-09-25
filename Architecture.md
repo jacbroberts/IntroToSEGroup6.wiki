@@ -1,1 +1,1 @@
-![](https://ibb.co/W6FnTDV)
+<a href="https://ibb.co/W6FnTDV"><img src="https://i.ibb.co/qd9BZ0J/Screenshot-2024-09-25-121556.png" alt="Architecture Diagram" border="0"></a>
