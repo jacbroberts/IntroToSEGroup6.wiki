@@ -12,7 +12,7 @@
 
 # User_story_4: Compare Product
 ## State
-
+<a href="https://ibb.co/dgVD3S2"><img src="https://i.ibb.co/6BTFp2P/Screenshot-2024-09-29-170521.png" alt="Screenshot-2024-09-29-170521" border="0"></a>
 ## Activity
 <a href="https://ibb.co/Bt3fFS2"><img src="https://i.ibb.co/hy9gwtF/Screenshot-2024-09-29-165228.png" alt="Screenshot-2024-09-29-165228" border="0"></a>
 
