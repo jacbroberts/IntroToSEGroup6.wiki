@@ -21,3 +21,9 @@
 <a href="https://ibb.co/1vx8qPY"><img src="https://i.ibb.co/f174pyV/State-for-Buy.png" alt="State-for-Buy" border="0"></a>
 ## Activity
 <a href="https://ibb.co/7NkstGm"><img src="https://i.ibb.co/h1Y3FKz/Activity-for-Buy.png" alt="Activity-for-Buy" border="0"></a>
+
+# User_story_6: Return Product
+## State
+<a href="https://ibb.co/LkN1h5r"><img src="https://i.ibb.co/K0KWzwD/Screenshot-2024-09-29-183242.png" alt="Screenshot-2024-09-29-183242" border="0"></a>
+## Activity
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/7RYc6p3/Screenshot-2024-09-29-184640.png" alt="Screenshot-2024-09-29-184640" border="0"></a><br /><a target='_blank' href='https://poetandpoem.com/weather'>weather poems</a><br />
