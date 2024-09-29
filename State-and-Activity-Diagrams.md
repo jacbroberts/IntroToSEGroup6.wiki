@@ -14,7 +14,7 @@
 ## State
 
 ## Activity
-<a href="https://ibb.co/wRHb8RB"><img src="https://i.ibb.co/0cNW1cm/Screenshot-2024-09-29-163721.png" alt="Screenshot-2024-09-29-163721" border="0"></a>
+<a href="https://ibb.co/Bt3fFS2"><img src="https://i.ibb.co/hy9gwtF/Screenshot-2024-09-29-165228.png" alt="Screenshot-2024-09-29-165228" border="0"></a>
 
 # User_story_5: Buy Product
 ## State
