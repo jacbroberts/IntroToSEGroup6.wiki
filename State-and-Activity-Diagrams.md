@@ -10,6 +10,12 @@
 ## Activity
 <a href="https://ibb.co/vdg04bg"><img src="https://i.ibb.co/z2jqV1j/Screenshot-25-9-2024-131115-lucid-app.jpg" alt="Screenshot-25-9-2024-131115-lucid-app" border="0"></a>
 
+# User_story_4: Compare Product
+## State
+
+## Activity
+<a href="https://ibb.co/wRHb8RB"><img src="https://i.ibb.co/0cNW1cm/Screenshot-2024-09-29-163721.png" alt="Screenshot-2024-09-29-163721" border="0"></a>
+
 # User_story_5: Buy Product
 ## State
 <a href="https://ibb.co/1vx8qPY"><img src="https://i.ibb.co/f174pyV/State-for-Buy.png" alt="State-for-Buy" border="0"></a>
