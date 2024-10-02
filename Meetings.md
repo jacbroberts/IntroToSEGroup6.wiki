@@ -24,3 +24,8 @@ Group parts ways
 # September 25, 2024
 ## 12:00
 Work on Sprint 2 continues. Group works on individual use case diagrams
+## 1:25
+Group parts ways
+# October 2, 2024
+## 12:00
+Final touches on Sprint 2 commence.
