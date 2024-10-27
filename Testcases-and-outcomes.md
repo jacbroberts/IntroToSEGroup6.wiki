@@ -37,3 +37,18 @@
 
 ## Test Outcomes
 ![image](https://github.com/user-attachments/assets/83293ccd-7465-4061-904f-f6cae171a61d)
+
+# Registration Feature
+## Test Cases
+### Test Case 1: correct username, passwords
+
+### Test Case 2: username already taken
+
+### Test Case 3: password too short
+
+### Test Case 4: make customer profile
+
+### Test Case 5: make seller profile
+## Test Outcomes
+![image](https://github.com/user-attachments/assets/8b57114c-df37-40c1-babf-d3904e0c6991)
+
