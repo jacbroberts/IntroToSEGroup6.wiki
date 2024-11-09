@@ -53,5 +53,79 @@
 ![image](https://github.com/user-attachments/assets/8b57114c-df37-40c1-babf-d3904e0c6991)
 
 # Search Feature
+## Test Cases
+### Test Case 1: Test Search None
+1. force a user to login
+2. go to products page
+3. all products should appear
 
+### Test Case 2: Test Search for product in database
+1. force a user to login
+2. create a product with name iPhone
+3. Search for iPhone by navigating to "/store/products/?search=iPhone"
+4. Check that iPhone appears in page
+
+### Test Case 3: Test Search for product not in database
+1. force a user to login
+2. create a product with name iPhone
+3. create a product with name Samsung
+3. Search for iPhone by navigating to "/store/products/?search=iPhone"
+4. Check that Samsung does not appear on page
+
+### Test Case 4: Test Search User Logged Out
+1. create products
+2. navigate to search page
+3. Check that user is redirected away from page
+
+### Test Case 5: Test No Search
+1. force a user to login
+2. Add products
+3. Check that all products appear when navigating to products page 
+
+## Test Outcomes
+![image](https://github.com/user-attachments/assets/16dbd0ff-7df6-47db-a16e-aced24002b06)
+
+# Sell Feature
+## Test Cases
+### Test Case 1: Successful sell
+1. force a user to login
+2. create a product
+3. add item to cart
+4. navigate to process payment page
+5. check that success message appears in response
+6. check that /store/sold/ shows product purchase
+
+### Test Case 2: No Buyer
+--checks that items in carts do not go straight to sellers sold list
+1. force a user to login
+2. create a product
+3. add item to cart
+4. check that item does not appear in sellers /store/sold/ 
+
+### Test Case 3: Payment Info Verification
+1. force a user to login
+2. create a product
+3. add item to cart
+4. process payment
+5. check that card information is correctly displayed to seller
+
+### Test Case 4: Payment Quantity verification
+1. force a user to login
+2. add a product
+3. add quantity 2 of product to cart
+4. checkout
+5. check that seller has correct quantity shown
+
+### Test Case 5: Seller Shipped product
+--checks that seller can remove sold items
+1. force a user to login
+2. create a product
+3. add product to cart
+4. checkout
+5. check that item appears in sellers sold list
+6. seller removes item
+7. check that item is removed
+
+## Test Outcomes
+![image](https://github.com/user-attachments/assets/30b8f46e-826e-4dcf-a23f-ac655c271d28)
 
