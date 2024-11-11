@@ -129,3 +129,38 @@
 ## Test Outcomes
 ![image](https://github.com/user-attachments/assets/30b8f46e-826e-4dcf-a23f-ac655c271d28)
 
+# Add Product Feature
+## Test Cases
+### Test Case 1: Successful add
+1. force a user to login
+2. create a product
+3. check that the page returns to home on success
+
+### Test Case 2: Price too high
+--checks that attempted product addition does not go through if price is too high
+1. force a user to login
+2. create a product with a higher price than allowed
+3. check if the page stayed the same
+
+### Test Case 3: Product Quantity too high
+--checks that attempted product addition does not go through if quantity is too high
+1. force a user to login
+2. create a product with a higher quantity than allowed
+3. check if the page stayed the same
+
+### Test Case 4: No description 
+1. force a user to login
+2. create a product with no description
+3. check if page changed to home if it did it is successful
+
+### Test Case 5: No name
+1. force a user to login
+2. create a product with no name
+3. check if page stayed the same, if it did it is successful
+
+
+## Test Outcomes
+![image](https://ibb.co/0Gf7Kfg)
+
+
+
