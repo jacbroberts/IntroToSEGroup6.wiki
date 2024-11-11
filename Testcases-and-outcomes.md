@@ -85,6 +85,40 @@
 ## Test Outcomes
 ![image](https://github.com/user-attachments/assets/16dbd0ff-7df6-47db-a16e-aced24002b06)
 
+# Payment Validation
+## Test Cases
+### Test Case 1: Valid payment information
+1. send a post response that contains the sample valid information
+2. check for 200 response
+2. check for proper status code and "Payment processed successfully."
+
+### Test Case 2: Invalid card number
+1. rewrite card number in valid sample to an invalid value
+2. send a post response that contains the sample invalid information
+3. check for 200 response
+4. check for correct error response
+
+### Test Case 3: Invalid cvv
+1. rewrite cvv in valid sample to an invalid value
+2. send a post response that contains the sample invalid information
+3. check for 200 response
+4. check for correct error response
+
+### Test Case 4: Invalid expiration date
+1. rewrite expiry date in valid sample to an invalid value
+2. send a post response that contains the sample invalid information
+3. check for 200 response
+4. check for correct error response
+
+### Test Case 5: Invalid billing address
+1. remove billing address in valid sample
+2. send a post response that contains the sample invalid information
+3. check for 200 response
+4. check for correct error response
+
+## Test Outcomes
+![All Test Cases](https://github.com/user-attachments/assets/a13a73b4-dd73-476a-b81d-46bfe7ece49a)
+
 # Sell Feature
 ## Test Cases
 ### Test Case 1: Successful sell
